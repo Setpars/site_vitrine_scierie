@@ -5,6 +5,7 @@
     text-decoration: none;
     font-family: Arial, Helvetica, sans-serif;
     box-sizing: border-box;
+    transition: 1s ease-in-out;
 }
 header{
     color: #fff;
@@ -282,3 +283,154 @@ footer h4::after{
     bottom: -10px;
     left: 40px;
 }
+.NomSite{
+        font-size: 2rem;
+}
+.fas{
+    font-size: 3rem;
+}
+
+.menu{
+    display: none;
+}
+@media screen and (max-width:984px){
+    header{
+       font-size: 12px;
+    }
+   
+    nav ul{
+        position: absolute;
+        background: #000;
+        height: fit-content;
+        width: 250px;
+        flex-direction: column;
+        padding: 20px;
+        gap: 20px;
+        right: 60px;
+        top: 0;
+        margin-top: -1000px;
+        transition: 0.5 ease-in-out;
+    }
+ 
+    nav ul li::after{
+        content: '';
+        width: 190px;
+        height: 2px;
+        background: #fff;
+        position: absolute;
+        bottom: -5px;
+        left: 0;
+    }
+   
+    .header_text{
+        font-size: 2.5rem;
+    }
+         .mobileMenu{
+        margin-top: 0;
+    }
+       nav ul li{
+       position: relative;
+    }
+    header{
+        height: 80vh;
+    }
+     .menu{
+        position: absolute;
+        display: block;
+        top: 6px;
+        right: 0;
+    }
+}
+
+@media screen and (max-width:820px){
+    .more{
+        font-size: 1rem;
+    }
+       .mobileMenu{
+        margin-top: 0;
+    }
+       nav ul li{
+       position: relative;
+    }
+    header{
+        height: 80vh;
+    }
+     .menu{
+        position: absolute;
+        display: block;
+        top: 6px;
+        right: 0;
+    }
+    .header_text{
+        margin-top: 200px;
+        font-size: 1.8rem;
+        font-weight: bold;
+        width: 300px;
+    }
+    .banner{
+        height: 20vh;
+    }
+    .moreInfo{
+        flex-direction: column;
+        width: 100%;
+    }
+    .moreInfo .imgInfo{
+        width: 100%;
+    }
+    .moreInfo div{
+        width: 100%;
+    }
+
+    .card {
+        width:40% ;
+        height: 30vh;
+        font-size: 0.8rem;
+    }
+    .card_container{
+        width: 90%;
+        gap: 10px;
+    }
+    .transport{
+        margin-top: 180px;
+        height: fit-content;
+        flex-direction: column;
+        justify-content: end;
+        align-items: end;
+    }
+    .transport_text{
+        flex-direction: column;
+        width: 100%;
+    }
+    .transport img{
+        margin-top: -20px;
+        width: 100%;
+    }
+    footer{
+        flex-direction: column;
+        width: 100%;
+        justify-content: center;
+    }
+    footer form{
+        width: 100%;
+    }
+    .input{
+        grid-template-columns: 1fr;
+        width: 100%;
+    }
+    .input input{
+        width: 100%;
+    }
+    
+    footer .contact{
+        width: 100%;
+    }
+    .contact .p{
+        width: 100%;
+    }
+
+    .textarea{
+        width: 100%;
+    }
+}
+
+
